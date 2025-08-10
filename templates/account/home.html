@@ -1,0 +1,12 @@
+{% extends 'account/base.html' %}
+
+{% block title %}Dashboard{% endblock %}
+
+{% block content %}
+    {% if user.is_authenticated %}
+        <h1>Welcome {{ user.username }} to the Dashboard</h1>
+        <p>Use the navigation bar to manage Countries and Categories.</p>
+    {% else %}
+        Try <a href="{% url 'register' %}">register</a> or <a href="{% url 'login' %}">login</a>
+    {% endif %}
+{% endblock %}
