@@ -14,6 +14,8 @@ urlpatterns = [
     path('categories/create/', views.category_create, name='category_create'),
     path('categories/update/<int:pk>/', views.category_update, name='category_update'),
     path('categories/delete/<int:pk>/', views.category_delete, name='category_delete'),
+    
+    path("calculator/", views.calculator_view, name="calculator"),
 
     # API
     path('api/countries', views_api.search_countries),
